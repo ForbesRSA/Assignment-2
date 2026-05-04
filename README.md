@@ -16,3 +16,5 @@
 6. The end display will show an option to review your answers and an option tomrestart the quiz and you score such as 5/5 will be shown. 
 ## Youtube link
 https://youtu.be/lRdmToNFolk
+references
+https://docs.python.org 2026 logging my code example log.d
